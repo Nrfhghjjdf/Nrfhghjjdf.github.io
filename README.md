@@ -1,2 +1,1 @@
-[tiktokw69HLekN3L8gb3qgvJ4v8cEMulHc2O7h.txt](https://github.com/user-attachments/files/36122925/tiktokw69HLekN3L8gb3qgvJ4v8cEMulHc2O7h.txt)
-tiktok-developers-site-verification=w69HLekN3L8gb3qgvJ4v8cEMulHc2O7h
+
