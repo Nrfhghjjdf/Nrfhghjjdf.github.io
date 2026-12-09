@@ -1,1 +1,1 @@
-tiktok-developers-site-verification=vyd8Tvsn3cWkQbXc3R4drn5GFxO4d13N
+tiktok-developers-site-verification=BJdYA3L5ZzH6M36dJShhzyEWvhDxCIow
